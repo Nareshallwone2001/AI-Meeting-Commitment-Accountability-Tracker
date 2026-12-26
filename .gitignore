@@ -1,0 +1,30 @@
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Database and private data
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+Correct_Test_Record.py
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend dependencies
+frontend/node_modules/
+frontend/dist/
+
+# IDE and operating system
+.vscode/
+.DS_Store
+Thumbs.db

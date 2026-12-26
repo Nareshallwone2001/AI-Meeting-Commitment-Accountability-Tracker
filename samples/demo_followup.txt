@@ -1,0 +1,3 @@
+Task #1: completed — backend API delivered.
+Task #2: blocked — branding assets missing.
+Decision: Review branding assets next Monday.

@@ -1,0 +1,4 @@
+Rahul: I completed the backend API and the tests passed.
+Priya: The UI design is blocked because branding assets are missing.
+Decision: Review branding assets next Monday.
+Question: When will the branding assets arrive?

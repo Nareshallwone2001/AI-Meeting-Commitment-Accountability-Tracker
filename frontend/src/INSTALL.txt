@@ -1,0 +1,7 @@
+Premium Meeting Report V7
+Back up frontend/src/main.jsx and style.css in your existing project.
+Replace both with the files in this ZIP, then refresh the browser.
+Open Meeting history and select a report. Verify extracted items, updates,
+transcript toggle and navigation. Print / Save as PDF opens the browser print
+ dialog; the printed report includes the original transcript, even if collapsed.
+No new packages or backend/database changes. Built from V6.

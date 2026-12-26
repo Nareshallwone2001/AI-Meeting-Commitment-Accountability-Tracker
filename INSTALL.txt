@@ -1,0 +1,9 @@
+Stop backend before changing files. Back up your project.
+Copy backend/main.py into your existing backend folder. No schema changes.
+Copy Correct_Test_Record.py into the project root. From that root, run:
+.venv\Scripts\python.exe Correct_Test_Record.py
+Review the preview. Only if it matches the unwanted test task, run:
+.venv\Scripts\python.exe Correct_Test_Record.py --apply
+The script backs up SQLite before deleting the one matched task and creation history; the original meeting report is retained. If matching fails, do not manually delete records.
+Restart with Start_Project.bat. The tests folder contains the additional regression test; copy test_classification.py if desired.
+Four automated tests passed locally; no live Ollama or Windows testing performed.

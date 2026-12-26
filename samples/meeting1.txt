@@ -1,0 +1,5 @@
+Rahul: I will complete the backend API by Friday.
+Priya: I will prepare the UI design by Wednesday.
+Decision: Use SQLite for the first release.
+Risk: Dataset delivery may be delayed.
+Question: Who will approve the deployment?
